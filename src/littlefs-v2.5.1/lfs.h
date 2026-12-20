@@ -8,6 +8,7 @@
 #ifndef LFS_H
 #define LFS_H
 
+#include "lfs_prefix.h"
 #include <stdint.h>
 #include <stdbool.h>
 #include "lfs_util.h"
